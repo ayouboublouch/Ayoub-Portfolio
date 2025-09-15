@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Import the JetBrains Mono font from Google Fonts */
+  @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100;200;300;400;500;600;700;800&display=swap');
+
+  /* Apply the JetBrains Mono font to the body */
+  body {
+    font-family: 'JetBrains Mono', monospace;
+    @apply bg-primary text-white leading-loose;
+
+  
+  }
+
+  /* Define your global styles here */
+  .h1 {
+    @apply text-[48px] xl:text-[88px] leading-[1.1] font-semibold italic ;
+  }
+  .h2 {
+    @apply text-[36px] xl:text-[48px] leading-[1.1] font-semibold;
+  }
+  .h3 {
+    @apply text-[20px] xl:text-[24px] leading-[1.1] font-semibold;
+  }
+
+  /* Add any other global styles as needed */
+}
